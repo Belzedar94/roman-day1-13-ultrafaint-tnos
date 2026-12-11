@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode 289
+! name Nancy Grace Roman Space Telescope
+# submitter
+! name D. Jimenez Alba
+! institution Independent / Claudestronomy
+# observers
+! name Roman Space Telescope WFI team
+# measurers
+! name D. Jimenez Alba
+# telescope
+! name Roman 2.4m
+! design Reflector
+! aperture 2.4
+! detector CMO
+! fRatio 7.9
+! pixelScale 0.11
+# comment
+! line Public NASA Roman Day-1 data (s3://stpubdata/roman/public), Program 1083 pass 1,
+! line 2026-09-30/10-01 UTC. Co-moving sub-stack centroids (notes=K) on static-sky-subtracted
+! line romancal L2 images (GWCS / Gaia DR3 frame). Geocentric spacecraft positions from JPL
+! line Horizons (target -211, ICRF_KM, ctr=399). Roman F146 AB mag in remarks.
+! line Candidate NMSR13 (pipeline ID v4A_029, wfi07, Tier C — Bright 3-Band Mover (7.2 vs 63.2 AU Unresolved)).
+trkSub|obsSubID|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|notes|logSNR|exp|remarks
+NMSR13|1083_wfi07_F146_063|CMO|289|ICRF_KM|399|1330025.6164|-299394.6323|-342034.3300|2026-09-30T16:51:20.819Z|303.52569890|-20.06398850|0.015|0.015|Gaia3|K|1.23|3528|PID1083 wfi07 F146 substack F146_AB=27.79
+NMSR13|1083_wfi07_F146_064|CMO|289|ICRF_KM|399|1330615.9924|-299144.3922|-341826.0224|2026-09-30T17:53:17.972Z|303.52550510|-20.06405060|0.015|0.015|Gaia3|K|1.18|3528|PID1083 wfi07 F146 substack F146_AB=27.79
+NMSR13|1083_wfi07_F106_065|CMO|289|ICRF_KM|399|1333763.3966|-297788.0748|-340692.8567|2026-09-30T23:26:25.964Z|303.52450800|-20.06431560|0.028|0.028|Gaia3|K|0.69|1176|PID1083 wfi07 F106 substack F146_AB=27.79

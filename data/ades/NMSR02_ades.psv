@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode 289
+! name Nancy Grace Roman Space Telescope
+# submitter
+! name D. Jimenez Alba
+! institution Independent / Claudestronomy
+# observers
+! name Roman Space Telescope WFI team
+# measurers
+! name D. Jimenez Alba
+# telescope
+! name Roman 2.4m
+! design Reflector
+! aperture 2.4
+! detector CMO
+! fRatio 7.9
+! pixelScale 0.11
+# comment
+! line Public NASA Roman Day-1 data (s3://stpubdata/roman/public), Program 1083 pass 1,
+! line 2026-09-30/10-01 UTC. Co-moving sub-stack centroids (notes=K) on static-sky-subtracted
+! line romancal L2 images (GWCS / Gaia DR3 frame). Geocentric spacecraft positions from JPL
+! line Horizons (target -211, ICRF_KM, ctr=399). Roman F146 AB mag in remarks.
+! line Candidate NMSR02 (pipeline ID v4B_full_055, wfi18, Tier A — L2-Confirmed Ultra-Faint KBO/TNO).
+trkSub|obsSubID|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|notes|logSNR|exp|remarks
+NMSR02|1083_wfi18_F146_006|CMO|289|ICRF_KM|399|1330025.6164|-299394.6323|-342034.3300|2026-09-30T16:51:20.819Z|302.73943530|-19.71198280|0.015|0.015|Gaia3|K|1.15|3528|PID1083 wfi18 F146 substack F146_AB=27.81
+NMSR02|1083_wfi18_F146_007|CMO|289|ICRF_KM|399|1330615.9924|-299144.3922|-341826.0224|2026-09-30T17:53:17.972Z|302.73919350|-19.71204180|0.015|0.015|Gaia3|K|1.00|3528|PID1083 wfi18 F146 substack F146_AB=27.81
+NMSR02|1083_wfi18_F106_008|CMO|289|ICRF_KM|399|1332451.9752|-298357.7879|-341169.6770|2026-09-30T21:07:02.375Z|302.73845790|-19.71222410|0.029|0.029|Gaia3|K|0.67|1176|PID1083 wfi18 F106 substack F146_AB=27.81
+NMSR02|1083_wfi18_F106_009|CMO|289|ICRF_KM|399|1333763.3966|-297788.0748|-340692.8567|2026-09-30T23:26:25.964Z|302.73792470|-19.71233470|0.035|0.035|Gaia3|K|0.60|1176|PID1083 wfi18 F106 substack F146_AB=27.81
+NMSR02|1083_wfi18_F158_010|CMO|289|ICRF_KM|399|1335738.6872|-296917.4532|-339961.8833|2026-10-01T02:57:59.584Z|302.73713590|-19.71254300|0.029|0.029|Gaia3|K|0.67|1176|PID1083 wfi18 F158 substack F146_AB=27.81
+NMSR02|1083_wfi18_F158_011|CMO|289|ICRF_KM|399|1337030.3320|-296339.9280|-339475.4802|2026-10-01T05:17:23.173Z|302.73660390|-19.71266330|0.026|0.026|Gaia3|K|0.72|1176|PID1083 wfi18 F158 substack F146_AB=27.81

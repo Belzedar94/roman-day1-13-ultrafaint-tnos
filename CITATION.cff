@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this catalog, ADES astrometry, or reproduction code, please cite this release."
+type: dataset
+title: "Thirteen Ultra-Faint Outer Solar System Objects (AB 27.8-28.6) Across All 18 WFI Detectors of NASA Roman Space Telescope Day-1 Program 1083"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "noemascope"
+date-released: "2026-12-11"
+version: "1.0.0"
+repository-code: "https://github.com/Belzedar94/roman-day1-13-ultrafaint-tnos"
+keywords:
+  - "Nancy Grace Roman Space Telescope"
+  - "Trans-Neptunian Objects"
+  - "Kuiper Belt"
+  - "Sednoids"
+  - "Shift-and-Stack"
+  - "MPC Station 289"
+  - "ADES"
+license: "MIT"
