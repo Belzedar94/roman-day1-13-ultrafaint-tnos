@@ -2,6 +2,8 @@
 
 **Author:** David Jiménez Alba (`@noemascope`, GitHub: `Belzedar94`)  
 **Date:** 2026-12-11  
+**Zenodo DOI:** `10.5281/zenodo.25092086` (<https://doi.org/10.5281/zenodo.25092086>)  
+**Skydex PR:** <https://github.com/macrogrants/skydex/pull/362>  
 **Dataset:** NASA Nancy Grace Roman Space Telescope — Public Day-1 Commissioning Program 1083, Pass 1 (`s3://stpubdata/roman/public/`, all 18/18 WFI SCAs `wfi01`–`wfi18`, 13.8-hour stare on 2026-09-30 / 2026-10-01 UTC across `F146`, `F106`, and `F158`).
 
 ---

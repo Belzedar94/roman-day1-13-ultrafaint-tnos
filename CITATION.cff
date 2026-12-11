@@ -8,6 +8,7 @@ authors:
     alias: "noemascope"
 date-released: "2026-12-11"
 version: "1.0.0"
+doi: "10.5281/zenodo.25092086"
 repository-code: "https://github.com/Belzedar94/roman-day1-13-ultrafaint-tnos"
 keywords:
   - "Nancy Grace Roman Space Telescope"
